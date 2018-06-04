@@ -1,6 +1,6 @@
-**Tarea final curso Seguridad Informática de la Universidad Católica del Uruguay**
+# Tarea final curso Seguridad Informática de la Universidad Católica del Uruguay
 
-Objetivos del Trabajo:
+## Objetivos del Trabajo:
 
 * Analizar diferentes soluciones de control de acceso lógico.
 * Analizar los diferentes algoritmos criptográficos, comparando soluciones simétricas y
@@ -14,7 +14,7 @@ Objetivos del Trabajo:
 * Realizar un trabajo de investigación que incluya el uso de la nueva cedula de identidad
 * uruguaya.
 
-Descripción del Trabajo:
+## Descripción del Trabajo:
 
 Documentar el análisis, especificación técnica y desarrollar un prototipo operativo de una
 solución que:
